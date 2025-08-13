@@ -434,11 +434,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-6 px-4 bg-gray-900 text-white text-center">
         <div className="max-w-sm mx-auto">
-          <p className="text-xs text-gray-400 mb-3">© 2024 Manual do Drink Caseiro. Todos os direitos reservados.</p>
-          <p className="text-xs text-gray-500">
-            Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de uma estratégia não
-            deve ser interpretada como uma garantia de resultados.
-          </p>
+          <p className="text-xs text-gray-400 mb-3">© 2024 Manual:50 drinks mais pedidos dos bares caros. Todos os direitos reservados.</p>
         </div>
       </footer>
     </main>
