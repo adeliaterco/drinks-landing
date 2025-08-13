@@ -387,7 +387,7 @@ export default function Home() {
             <AccordionItem value="item-1">
               <AccordionTrigger className="text-sm text-left">É difícil fazer os drinks?</AccordionTrigger>
               <AccordionContent className="text-sm">
-                Não! Todas as receitas são explicadas passo a passo, com vídeos e medidas exatas. Qualquer pessoa
+                Não! Todas as receitas são explicadas passo a passo, com medidas exatas. Qualquer pessoa
                 consegue fazer.
               </AccordionContent>
             </AccordionItem>
